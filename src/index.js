@@ -3,5 +3,7 @@ function sayHi(name) {
 }
 
 module.exports = sayHi
-//your momma
+
 function sayBye(name) {
+  return `Goodbye there ${name}`
+}
